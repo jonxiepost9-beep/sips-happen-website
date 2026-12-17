@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+{{fontLinks}}
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announce">
+  <button class="announce-arrow" data-step="-1" aria-label="Previous message">&#8249;</button>
+  <p id="announce-text">{{announcement}}</p>
+  <button class="announce-arrow" data-step="1" aria-label="Next message">&#8250;</button>
+</div>
+
+<header class="header">
+  <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+    <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <nav class="nav" id="nav">
+    <a href="#shop">Shop</a>
+    <a href="#how">How it works</a>
+    <a href="#reviews">Reviews</a>
+  </nav>
+  <a class="wordmark" href="#top">{{wordmark}}</a>
+  <div class="header-right">
+    <a class="btn btn-blush btn-sm header-cta" href="#shop">{{headerCta}}</a>
+    <button class="icon-btn hide-sm" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+    <button class="icon-btn" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.500 4-6 8-6s7 1.500 8 6"/></svg></button>
+    <button class="icon-btn cart-btn" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Zm4 0a3 3 0 0 1 6 0"/></svg><span class="cart-count" id="cart-count" hidden>0</span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="pdp" id="shop">
+  <div class="gallery">
+    <div class="stage">
+      <div class="rail" id="rail">
+        <figure class="slide slide-hero arch"><img class="product-img" id="hero-img" src="{{heroImage}}" alt="{{heroAlt}}"></figure>
+        {{gallerySlides}}
+      </div>
+    </div>
+    <div class="thumbs" id="thumbs">
+      <button class="thumb is-on" aria-label="Product photo"><img id="thumb-img" src="{{heroImage}}" alt=""></button>
+      {{thumbs}}
+    </div>
+    <a class="view-all" href="#reviews">View all</a>
+  </div>
+
+  <div class="buy">
+    <div class="buy-card">
+      <div class="bubbles">
+        {{reviewBubble}}
+        <span class="bubble bubble-dark">{{socialProof}}</span>
+      </div>
+      <div class="buy-head">
+        <p class="eyebrow">{{brand}}</p>
+        <h1>{{product}}</h1>
+        <p class="sub">{{tagline}}</p>
+        <ul class="pills">{{pills}}</ul>
+      </div>
+      <div class="buy-body">
+        {{variantPicker}}
+        <p class="label">Select size:</p>
+        <div class="sizes" role="radiogroup" aria-label="Pack size">{{sizes}}</div>
+        <div class="offer">
+          <div class="offer-top">
+            <div><strong>One-time purchase</strong><span>Pay once. No subscription.</span></div>
+            <p class="price">$<span class="js-price">00.00</span></p>
+          </div>
+          <ul class="checks">{{perks}}</ul>
+        </div>
+        <div class="cta-row">
+          <div class="stepper">
+            <button id="minus" aria-label="Decrease quantity">−</button>
+            <output id="qty">1</output>
+            <button id="plus" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="btn btn-primary btn-cta js-add" id="main-cta"><span>Add to cart · $<span class="js-total">00.00</span></span></button>
+        </div>
+        <div class="accordion">
+          <details open><summary>The details</summary><dl>{{details}}</dl></details>
+          <details><summary>{{careTitle}}</summary><p>{{care}}</p></details>
+        </div>
+      </div>
+    </div>
+    {{pair}}
+  </div>
+</section>
+
+<section class="band how" id="how">
+  <div class="split panel">
+    <div class="split-text">
+      <h2>{{howHeading}}</h2>
+      <p class="lead">{{howLead}}</p>
+      <ol class="steps">{{steps}}</ol>
+      <!--tip--><p class="tip"><strong>Hot tip:</strong> {{tip}}</p><!--/tip-->
+    </div>
+    <div class="split-media">{{video}}</div>
+  </div>
+</section>
+
+<section class="band faq-row">
+  <!--lifestyle-->{{lifestyle}}<!--/lifestyle-->
+  <div class="panel faq">
+    <h2>Got questions?</h2>
+    <div class="accordion plus-dots">{{faq}}</div>
+  </div>
+</section>
+
+<!--founder-->
+<section class="band">
+  <div class="split panel founder">
+    <div class="split-text">
+      <h2>From our founder</h2>
+      <blockquote>“{{founderQuote}}”</blockquote>
+      <p class="who"><strong>{{founderName}}</strong><br>Founder of {{brand}}</p>
+    </div>
+    {{founderPhoto}}
+  </div>
+</section>
+
+<!--/founder-->
+
+<!--more-->
+<section class="more">
+  <h2>You'll love these</h2>
+  <div class="cards">{{cards}}</div>
+</section>
+
+<!--/more-->
+
+<section class="reviews" id="reviews">
+  {{reviews}}
+</section>
+</main>
+
+<!--fineprint--><p class="fineprint">{{fineprint}}</p><!--/fineprint-->
+
+<!--footer-->
+<footer class="footer">
+  <form class="signup" id="signup">
+    <h2>{{signupHeading}}</h2>
+    <p>{{signupText}}</p>
+    <input type="email" required placeholder="Enter your email" aria-label="Email">
+    <button class="btn btn-blush" type="submit">Stay in touch</button>
+    <p class="muted-light" id="signup-note" aria-live="polite"></p>
+  </form>
+  <div class="footer-links">
+    <div class="social"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Facebook</a><a href="#">Pinterest</a></div>
+    <div class="accordion">
+      <details><summary>Shop</summary><p><a href="#shop">{{product}}</a></p></details>
+      <details><summary>Community</summary><p>[Links]</p></details>
+      <details><summary>Company</summary><p>[Links]</p></details>
+      <details><summary>Support</summary><p>[Links]</p></details>
+    </div>
+    <div class="legal"><p>{{businessName}}<br>{{businessAddress}}<br>{{website}}</p><span class="wordmark">{{wordmark}}</span></div>
+    <p class="region">{{region}}</p>
+  </div>
+</footer>
+<!--/footer-->
+
+<div class="sticky-bar" id="sticky" hidden>
+  <button class="btn btn-primary js-add">Add to cart · $<span class="js-total">00.00</span></button>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

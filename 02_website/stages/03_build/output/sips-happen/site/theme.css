@@ -1,0 +1,22 @@
+:root {
+  --surface: #fdf3f3;
+  --surface-raised: #ffffff;
+  --blush: #f3c2c6;
+  --blush-soft: #f9dee0;
+  --ink: #262628;
+  --ink-muted: #6a5558;
+  --on-blush: #262628;
+  --rose: #ea6f86;
+  --rose-deep: #b02f57;
+  --coral-deep: #b8321f;
+  --orange: #ee8a55;
+  --noir: #232325;
+  --cream: #fbefea;
+  --silver: #c9cbce;
+  --border: #f0d2d5;
+  --border-strong: #a9676f;
+  --shadow-soft: 0 12px 32px rgba(176, 47, 87, 0.16);
+  --arch-radius: 999px 999px 0 0;
+  --display: "Fraunces", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+}

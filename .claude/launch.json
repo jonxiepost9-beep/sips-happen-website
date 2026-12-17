@@ -1,0 +1,33 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sips-happen",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4173",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "D:/Dropshipping/Website Maker/Sips Happen/landing-page"
+      ],
+      "port": 4173
+    },
+    {
+      "name": "site-sips-happen",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4180",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "D:/Dropshipping/02_website/stages/03_build/output/sips-happen/site"
+      ],
+      "port": 4180
+    }
+  ]
+}

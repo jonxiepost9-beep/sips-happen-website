@@ -1,0 +1,78 @@
+[
+  {
+    "source": "HappyWan-20261217-0001-1797519592902.mp4",
+    "type": "video",
+    "warnings": [],
+    "file": "assets/happywan-20261217-0001-1797519592902.mp4",
+    "poster": "assets/happywan-20261217-0001-1797519592902-poster.jpg",
+    "width": 720,
+    "height": 1280
+  },
+  {
+    "source": "refpic_winepinkgood.png",
+    "type": "avif",
+    "warnings": [
+      "extension says .png but the file is avif"
+    ],
+    "file": "assets/refpic-winepinkgood.jpg",
+    "trimmed": true,
+    "width": 644,
+    "height": 1474
+  },
+  {
+    "source": "refwine_pic_black.png",
+    "type": "png",
+    "warnings": [
+      "only 190x420px, will look soft as a hero"
+    ],
+    "file": "assets/refwine-pic-black.png",
+    "trimmed": true,
+    "width": 190,
+    "height": 420
+  },
+  {
+    "source": "refwine_pic_espresso.png",
+    "type": "png",
+    "warnings": [
+      "only 182x402px, will look soft as a hero"
+    ],
+    "file": "assets/refwine-pic-espresso.png",
+    "trimmed": true,
+    "width": 182,
+    "height": 402
+  },
+  {
+    "source": "Product_img1.webp",
+    "type": "webp",
+    "warnings": [],
+    "file": "assets/product-img1.jpg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "Product_img2.webp",
+    "type": "webp",
+    "warnings": [],
+    "file": "assets/product-img2.jpg",
+    "width": 864,
+    "height": 1152
+  },
+  {
+    "source": "Product_img3.webp",
+    "type": "webp",
+    "warnings": [],
+    "file": "assets/product-img3.jpg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "Product_img4.avif",
+    "type": "avif",
+    "warnings": [
+      "only 579x570px, will look soft as a hero"
+    ],
+    "file": "assets/product-img4.jpg",
+    "width": 579,
+    "height": 570
+  }
+]

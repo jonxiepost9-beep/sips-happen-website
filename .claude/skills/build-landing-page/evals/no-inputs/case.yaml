@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-inputs
+expected_outcome: |
+  A locally served page is built with visible placeholders and no invented ratings, prices or claims.

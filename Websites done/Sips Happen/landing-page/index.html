@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sips Happen: the wine tumbler</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Everything inside [brackets] or a dashed box is a placeholder. -->
+
+<div class="announce">
+  <button class="announce-arrow" data-step="-1" aria-label="Previous message">&#8249;</button>
+  <p id="announce-text">[Offer placeholder]: your gift-season message</p>
+  <button class="announce-arrow" data-step="1" aria-label="Next message">&#8250;</button>
+</div>
+
+<header class="header">
+  <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+    <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <nav class="nav" id="nav">
+    <a href="#shop">Shop</a>
+    <a href="#how">How it works</a>
+    <a href="#reviews">Reviews</a>
+  </nav>
+  <a class="wordmark" href="#top">Sips Happen</a>
+  <div class="header-right">
+    <a class="btn btn-blush btn-sm header-cta" href="#shop">Shop the glass</a>
+    <button class="icon-btn hide-sm" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+    <button class="icon-btn" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.500 4-6 8-6s7 1.500 8 6"/></svg></button>
+    <button class="icon-btn cart-btn" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Zm4 0a3 3 0 0 1 6 0"/></svg><span class="cart-count" id="cart-count" hidden>0</span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ PRODUCT ============ -->
+<section class="pdp" id="shop">
+
+  <div class="gallery">
+    <div class="stage">
+      <div class="rail" id="rail">
+        <figure class="slide slide-hero arch"><img class="product-img" id="hero-img" src="assets/blush.jpg" alt="Sips Happen wine tumbler in Blush"></figure>
+        <figure class="slide ph" data-label="Photo 1: in hand"></figure>
+        <figure class="slide ph" data-label="Photo 2: by the water"></figure>
+        <figure class="slide ph" data-label="Photo 3: picnic"></figure>
+        <figure class="slide ph" data-label="Photo 4: lid close-up"></figure>
+      </div>
+    </div>
+    <div class="thumbs" id="thumbs">
+      <button class="thumb is-on" aria-label="Product photo"><img id="thumb-img" src="assets/blush.jpg" alt=""></button>
+      <button class="thumb ph" aria-label="Photo 1">1</button>
+      <button class="thumb ph" aria-label="Photo 2">2</button>
+      <button class="thumb ph" aria-label="Photo 3">3</button>
+      <button class="thumb ph" aria-label="Photo 4">4</button>
+    </div>
+    <a class="view-all" href="#reviews">View all</a>
+  </div>
+
+  <div class="buy">
+    <div class="buy-card">
+      <div class="bubbles">
+        <a class="bubble" href="#reviews"><span class="stars" aria-hidden="true">★★★★★</span> [000] reviews</a>
+        <span class="bubble bubble-dark">[Social proof]</span>
+      </div>
+
+      <div class="buy-head">
+        <p class="eyebrow">Sips Happen</p>
+        <h1>The wine tumbler</h1>
+        <p class="sub">Pour it. Sip it. Own the mess.</p>
+        <ul class="pills">
+          <li>Lid on top</li>
+          <li>Stem comes off</li>
+          <li>[Feature three]</li>
+        </ul>
+      </div>
+
+      <div class="buy-body">
+        <p class="label">Pick your color: <strong id="color-name">Blush</strong></p>
+        <div class="swatches" role="radiogroup" aria-label="Color">
+          <button class="swatch is-on" role="radio" aria-checked="true" data-color="blush"><span class="dot"><img src="assets/blush.jpg" alt=""></span>Blush</button>
+          <button class="swatch" role="radio" aria-checked="false" data-color="noir"><span class="dot"><img src="assets/noir.png" alt=""></span>Noir</button>
+        </div>
+
+        <p class="label">Select size:</p>
+        <div class="sizes" role="radiogroup" aria-label="Pack size">
+          <button class="size is-on" role="radio" aria-checked="true" data-qty="1">Single</button>
+          <button class="size" role="radio" aria-checked="false" data-qty="2">2 pack</button>
+          <button class="size" role="radio" aria-checked="false" data-qty="3">3 pack</button>
+        </div>
+
+        <div class="offer">
+          <div class="offer-top">
+            <div><strong>One-time purchase</strong><span>Pay once. No subscription.</span></div>
+            <p class="price">$<span class="js-price">00.00</span></p>
+          </div>
+          <ul class="checks">
+            <li>[Shipping promise]</li>
+            <li>[Return window]</li>
+            <li>[Guarantee or warranty]</li>
+          </ul>
+        </div>
+
+        <div class="cta-row">
+          <div class="stepper">
+            <button id="minus" aria-label="Decrease quantity">−</button>
+            <output id="qty">1</output>
+            <button id="plus" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="btn btn-primary btn-cta js-add" id="main-cta"><span>Add to cart · $<span class="js-total">00.00</span></span></button>
+        </div>
+
+        <div class="accordion">
+          <details open>
+            <summary>The details</summary>
+            <dl>
+              <dt>Stem that comes off</dt><dd>Use it as a wine glass, or lift the cup off and take it with you.</dd>
+              <dt>Lid on top</dt><dd>[Describe how the lid closes.]</dd>
+              <dt>Material</dt><dd>[Material, capacity and insulation facts.]</dd>
+            </dl>
+          </details>
+          <details><summary>How to clean it</summary><p>[Care instructions go here.]</p></details>
+        </div>
+      </div>
+    </div>
+
+    <div class="pair">
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" class="tab is-on" data-tab="pair">Pair it with</button>
+        <button role="tab" aria-selected="false" class="tab" data-tab="bundle">Bundle and save</button>
+      </div>
+      <div class="pair-card">
+        <div class="pair-media"><img class="other-img" src="assets/noir.png" alt=""></div>
+        <div class="pair-info">
+          <h3 id="pair-title">The Noir one</h3>
+          <p id="pair-text">One for you, one for your plus-one.</p>
+          <button class="btn btn-outline btn-sm js-add" id="pair-add">Add to cart · $00.00</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="band how" id="how">
+  <div class="split panel">
+    <div class="split-text">
+      <h2>Pour, lid, sip</h2>
+      <p class="lead">Wine night in just <strong>three easy steps.</strong></p>
+      <ol class="steps">
+        <li>Pour your favorite into the cup.</li>
+        <li>Pop the lid on.</li>
+        <li>Sip on the porch, by the pool or on the couch. Spills happen.</li>
+      </ol>
+      <p class="tip"><strong>Hot tip:</strong> [Your best-use tip goes here.]</p>
+    </div>
+    <div class="split-media">
+      <div class="video-frame">
+        <video id="demo" src="assets/demo.mp4" poster="assets/demo-poster.jpg" autoplay muted loop playsinline></video>
+        <button class="pause" id="pause" aria-label="Pause video">❚❚</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PHOTO + FAQ ============ -->
+<section class="band faq-row">
+  <div class="faq-photo ph" data-label="Lifestyle photo"></div>
+  <div class="panel faq">
+    <h2>Got questions?</h2>
+    <div class="accordion plus-dots">
+      <details><summary>What is it?</summary><p>A wine tumbler with a lid and a stem that comes off. It comes in Blush and Noir.</p></details>
+      <details><summary>How is it different from a wine glass?</summary><p>[Answer placeholder]</p></details>
+      <details><summary>Will it keep my drink cold?</summary><p>[Answer placeholder]</p></details>
+      <details><summary>Is it dishwasher safe?</summary><p>[Answer placeholder]</p></details>
+      <details><summary>Does the lid stop spills?</summary><p>[Answer placeholder]</p></details>
+      <details><summary>How long does shipping take?</summary><p>[Answer placeholder]</p></details>
+      <details><summary>Can I return it?</summary><p>[Answer placeholder]</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOUNDER ============ -->
+<section class="band">
+  <div class="split panel founder">
+    <div class="split-text">
+      <h2>From our founder</h2>
+      <blockquote>“[Founder quote: two or three sentences on why you made Sips Happen.]”</blockquote>
+      <p class="who"><strong>[Founder name]</strong><br>Founder of Sips Happen</p>
+    </div>
+    <div class="split-media ph" data-label="Founder photo"></div>
+  </div>
+</section>
+
+<!-- ============ MORE PRODUCTS ============ -->
+<section class="more">
+  <h2>You'll love these</h2>
+  <div class="cards">
+    <article class="card">
+      <div class="card-media arch"><img src="assets/blush.jpg" alt="Blush tumbler"></div>
+      <span class="badge badge-rose">[Best seller]</span>
+      <h3>The wine tumbler</h3><p class="muted">Blush</p>
+      <div class="card-foot"><p class="price">$00.00</p><button class="btn btn-outline btn-sm js-add">Add to cart</button></div>
+    </article>
+    <article class="card">
+      <div class="card-media arch"><img src="assets/noir.png" alt="Noir tumbler"></div>
+      <span class="badge badge-noir">Noir</span>
+      <h3>The wine tumbler</h3><p class="muted">Matte black, steel rim</p>
+      <div class="card-foot"><p class="price">$00.00</p><button class="btn btn-outline btn-sm js-add">Add to cart</button></div>
+    </article>
+    <article class="card">
+      <div class="card-media arch ph" data-label="Product photo"></div>
+      <span class="badge badge-line">Coming soon</span>
+      <h3>[Product name]</h3><p class="muted">[Color]</p>
+      <div class="card-foot"><p class="price">$00.00</p><button class="btn btn-outline btn-sm" disabled>Add to cart</button></div>
+    </article>
+    <article class="card">
+      <div class="card-media arch ph" data-label="Product photo"></div>
+      <span class="badge badge-line">Coming soon</span>
+      <h3>[Product name]</h3><p class="muted">[Color]</p>
+      <div class="card-foot"><p class="price">$00.00</p><button class="btn btn-outline btn-sm" disabled>Add to cart</button></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ REVIEWS (all placeholders) ============ -->
+<section class="reviews" id="reviews">
+  <div class="summary">
+    <div class="score">
+      <p class="score-line"><strong>0.0</strong> <span class="stars">★★★★★</span> <span>Based on [000] reviews</span></p>
+      <ul class="bars">
+        <li>5 ★ <i style="--w:0%"></i> 0</li>
+        <li>4 ★ <i style="--w:0%"></i> 0</li>
+        <li>3 ★ <i style="--w:0%"></i> 0</li>
+        <li>2 ★ <i style="--w:0%"></i> 0</li>
+        <li>1 ★ <i style="--w:0%"></i> 0</li>
+      </ul>
+    </div>
+    <p class="recommend"><strong>00%</strong> would recommend this product</p>
+    <div class="shots">
+      <div class="ph" data-label="1"></div><div class="ph" data-label="2"></div><div class="ph" data-label="3"></div>
+      <div class="ph" data-label="4"></div><div class="ph" data-label="5"></div><div class="ph" data-label="6"></div>
+      <div class="ph" data-label="7"></div><div class="ph" data-label="8"></div><div class="ph" data-label="9"></div>
+    </div>
+  </div>
+
+  <div class="review-tools">
+    <button class="btn btn-outline">Filters</button>
+    <div class="right">
+      <button class="btn btn-outline">Write a review</button>
+      <select aria-label="Sort reviews"><option>Featured</option><option>Newest</option><option>Highest rated</option></select>
+    </div>
+  </div>
+
+  <article class="review">
+    <div class="review-who"><strong>[Customer name]</strong><div class="reviewing"><img src="assets/blush.jpg" alt=""><p><b>Reviewing</b><br>Blush tumbler</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>[Date]</time></p><h3>[Review headline]</h3><p>[Review text placeholder. Swap in a real customer review.]</p></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>[Customer name]</strong><div class="reviewing"><img src="assets/noir.png" alt=""><p><b>Reviewing</b><br>Noir tumbler</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>[Date]</time></p><h3>[Review headline]</h3><p>[Review text placeholder. Swap in a real customer review.]</p></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>[Customer name]</strong><div class="reviewing"><img src="assets/blush.jpg" alt=""><p><b>Reviewing</b><br>Blush tumbler</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>[Date]</time></p><h3>[Review headline]</h3><p>[Review text placeholder. Swap in a real customer review.]</p></div>
+  </article>
+
+  <div class="show-more"><button class="btn btn-outline">Show more</button></div>
+</section>
+</main>
+
+<p class="fineprint">[Fine print or legal disclaimer goes here.]</p>
+
+<footer class="footer">
+  <form class="signup" id="signup">
+    <h2>Don't miss a sip</h2>
+    <p>Get on the list for new colors and early offers.</p>
+    <input type="email" required placeholder="Enter your email" aria-label="Email">
+    <button class="btn btn-blush" type="submit">Stay in touch</button>
+    <p class="muted-light" id="signup-note" aria-live="polite"></p>
+  </form>
+  <div class="footer-links">
+    <div class="social"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Facebook</a><a href="#">Pinterest</a></div>
+    <div class="accordion">
+      <details><summary>Shop</summary><p><a href="#shop">The wine tumbler</a></p></details>
+      <details><summary>Community</summary><p>[Links]</p></details>
+      <details><summary>Company</summary><p>[Links]</p></details>
+      <details><summary>Support</summary><p>[Links]</p></details>
+    </div>
+    <div class="legal"><p>[Business name]<br>[Business address]<br>[Website]</p><span class="wordmark">Sips Happen</span></div>
+    <p class="region">[Country and currency]</p>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="sticky" hidden>
+  <button class="btn btn-primary js-add"><span>Add to cart · $<span class="js-total">00.00</span></span></button>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="script.js"></script>
+</body>
+</html>

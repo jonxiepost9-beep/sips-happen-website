@@ -1,0 +1,121 @@
+{
+  "brand": "Sips Happen",
+  "product": "The wine tumbler",
+  "tagline": "Pour it. Sip it. Own the mess.",
+  "socialProof": "“Worth every penny”",
+  "headerCta": "Shop the glass",
+  "variants": [
+    {
+      "name": "Blush",
+      "image": "assets/refpic-winepinkgood.jpg",
+      "note": "Blush"
+    },
+    {
+      "name": "Noir",
+      "image": "assets/refwine-pic-black.png",
+      "note": "Matte black, steel rim",
+      "badge": "Noir",
+      "badgeTone": "noir"
+    },
+    {
+      "name": "Espresso",
+      "image": "assets/refwine-pic-espresso.png",
+      "note": "Espresso brown, steel rim",
+      "badge": "Espresso",
+      "badgeTone": "line"
+    }
+  ],
+  "packs": [
+    { "label": "Single", "count": 1, "price": 39.99 },
+    { "label": "2 pack", "count": 2, "price": 79.98 },
+    { "label": "3 pack", "count": 3, "price": 119.97 }
+  ],
+  "announcements": ["Free shipping on orders over $60"],
+  "perks": ["$5.99 shipping, free on orders over $60", "[Return window]", "[Guarantee or warranty]"],
+  "gallery": [
+    { "image": "assets/product-img1.jpg", "label": "Blush tumbler taken apart: cup, lid and stem" },
+    { "image": "assets/product-img2.jpg", "label": "Blush tumbler on a table with cheese and grapes" },
+    { "image": "assets/product-img3.jpg", "label": "Noir tumbler with its stem on, and off in a car" },
+    { "image": "assets/product-img4.jpg", "label": "Espresso, Blush and Noir tumblers side by side" }
+  ],
+  "pills": [
+    "Lid on top",
+    "Stem comes off",
+    "Double-wall steel"
+  ],
+  "details": [
+    [
+      "Stem that comes off",
+      "Use it as a wine glass, or lift the cup off and take it with you."
+    ],
+    [
+      "Lid on top",
+      "The lid sits on top of the cup and helps stop spills."
+    ],
+    [
+      "Material",
+      "Stainless steel with two walls and a vacuum between them, rated to keep drinks cold or warm for 7 to 12 hours."
+    ]
+  ],
+  "careTitle": "How to clean it",
+  "care": "Wash it by hand so it lasts longer, and keep it out of the microwave. Wipe the magnet surfaces clean so the stem holds.",
+  "video": "assets/happywan-20261217-0001-1797519592902.mp4",
+  "poster": "assets/happywan-20261217-0001-1797519592902-poster.jpg",
+  "howTo": {
+    "heading": "Pour, lid, sip",
+    "lead": "Wine night in just three easy steps.",
+    "steps": [
+      "Pour your favorite into the cup.",
+      "Pop the lid on.",
+      "Sip on the porch, by the pool or on the couch. Spills happen."
+    ]
+  },
+  "faq": [
+    ["What is it?", "A stainless steel wine tumbler with a lid and a magnetic stem. Keep the stem on for a wine glass, or pull it off and take the cup with you. It comes in Blush, Noir and Espresso."],
+    ["How is it different from a wine glass?", "It has two steel walls with a vacuum between them, rated to keep drinks cold or warm for 7 to 12 hours. You can drop the worry about broken glass, and the lid helps stop spills."],
+    ["Is it dishwasher safe?", "Wash it by hand so it lasts longer, and keep it out of the microwave. Wipe the magnet surfaces clean so the stem holds."],
+    ["How much is shipping?", "Shipping is $5.99. It is free on orders over $60."],
+    ["How long does shipping take?", "Plan on about 2 to 3 weeks for delivery within the US."],
+    ["Can I return it?"]
+  ],
+  "hide": ["tip", "lifestyle", "founder", "more", "fineprint", "footer"],
+  "reviews": [
+    {"name": "Shopper", "date": "02 Dec 2026", "rating": 5, "body": "The magnetic connection is stable and strong. It doesn't come off when I lift the full cup, absolutely secure.", "variant": "Frosted Brown"},
+    {"name": "Shopper", "date": "02 Dec 2026", "rating": 5, "body": "Vacuum insulation works amazingly well. my white wine stayed chilled for hours even sitting out in warm outdoor sunshine.", "variant": "Frosted Brown"},
+    {"name": "Shopper", "date": "02 Dec 2026", "rating": 5, "body": "As shown in the photos. Elegant for dining and practical for traveling.", "variant": "Frosted Brown"},
+    {"name": "Shopper", "date": "02 Dec 2026", "rating": 5, "body": "", "variant": "Frosted Brown"},
+    {"name": "Shopper", "date": "02 Dec 2026", "rating": 5, "body": "", "variant": "Frosted Brown"},
+    {"name": "Shopper", "date": "02 Dec 2026", "rating": 5, "body": "", "variant": "Frosted Brown"},
+    {"name": "Shopper", "date": "02 Dec 2026", "rating": 5, "body": "", "variant": "Frosted Brown"},
+    {"name": "t***r", "date": "26 Nov 2026", "rating": 5, "body": "Best portable wine glass i’ve ordered! it holds temperature well, suitable for home bar and gatherings. worth every penny.", "variant": "Black", "photos": ["assets/reviews/review-01.jpg", "assets/reviews/review-02.jpg"]},
+    {"name": "e***r", "date": "25 Nov 2026", "rating": 5, "body": "This magnetic wine glass is very ingenious! The stem holds firmly and is easy to disassemble and clean. It keeps drinks cold for hours, making it ideal for outdoor parties.", "variant": "Black", "photos": ["assets/reviews/review-03.jpg"]},
+    {"name": "c***r", "date": "25 Nov 2026", "rating": 5, "body": "Great creative design! The magnetic detachable stem is a really cool feature. It feels stable, the leak-proof lid fits well, ideal for wine and cocktails.", "variant": "Black", "photos": ["assets/reviews/review-04.jpg"]},
+    {"name": "k***r", "date": "24 Nov 2026", "rating": 5, "body": "This stainless steel wine goblet is so elegant! the double-wall design keeps my wine cold for hours, no condensation on the outside. love the magnetic lid, fits tightly and prevents spills. shatterproof, perfect for outdoor parties!", "variant": "Black", "photos": ["assets/reviews/review-05.jpg"]},
+    {"name": "g***r", "date": "26 Nov 2026", "rating": 5, "body": "Very creative magnetic goblet! elegant appearance, good sealing. it has become my go-to cup for daily dinner.", "variant": "Black", "photos": ["assets/reviews/review-06.jpg", "assets/reviews/review-07.jpg"]},
+    {"name": "e***r", "date": "26 Nov 2026", "rating": 5, "body": "I was worried it would spill, but the magnetic stem fits perfectly. it’s lightweight and looks elegant on the dinner table.", "variant": "Black", "photos": ["assets/reviews/review-08.jpg", "assets/reviews/review-09.jpg"]},
+    {"name": "l***r", "date": "26 Nov 2026", "rating": 5, "body": "Multiple color options are fantastic! the cup feels smooth, magnetic assembly is simple, great gift for wine lovers.", "variant": "Black", "photos": ["assets/reviews/review-10.jpg"]}
+  ],
+  "signupHeading": "Don't miss a sip",
+  "signupText": "Get on the list for new colors and early offers.",
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Fraunces:opsz,wght@9..144,600&display=swap",
+  "theme": {
+    "surface": "#fdf3f3",
+    "blush": "#f3c2c6",
+    "blush-soft": "#f9dee0",
+    "ink": "#262628",
+    "ink-muted": "#6a5558",
+    "on-blush": "#262628",
+    "rose": "#ea6f86",
+    "rose-deep": "#b02f57",
+    "coral-deep": "#b8321f",
+    "orange": "#ee8a55",
+    "noir": "#232325",
+    "cream": "#fbefea",
+    "silver": "#c9cbce",
+    "border": "#f0d2d5",
+    "border-strong": "#a9676f",
+    "shadow-soft": "0 12px 32px rgba(176, 47, 87, 0.16)",
+    "display": "\"Fraunces\", Georgia, serif",
+    "sans": "\"DM Sans\", Arial, sans-serif"
+  }
+}

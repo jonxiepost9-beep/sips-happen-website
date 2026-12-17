@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sips Happen: The wine tumbler</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&amp;family=Fraunces:opsz,wght@9..144,600&amp;display=swap">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announce">
+  <button class="announce-arrow" data-step="-1" aria-label="Previous message">&#8249;</button>
+  <p id="announce-text">Free shipping on orders over $60</p>
+  <button class="announce-arrow" data-step="1" aria-label="Next message">&#8250;</button>
+</div>
+
+<header class="header">
+  <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+    <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <nav class="nav" id="nav">
+    <a href="#shop">Shop</a>
+    <a href="#how">How it works</a>
+    <a href="#reviews">Reviews</a>
+  </nav>
+  <a class="wordmark" href="#top">Sips Happen</a>
+  <div class="header-right">
+    <a class="btn btn-blush btn-sm header-cta" href="#shop">Shop the glass</a>
+    <button class="icon-btn hide-sm" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+    <button class="icon-btn" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.500 4-6 8-6s7 1.500 8 6"/></svg></button>
+    <button class="icon-btn cart-btn" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Zm4 0a3 3 0 0 1 6 0"/></svg><span class="cart-count" id="cart-count" hidden>0</span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="pdp" id="shop">
+  <div class="gallery">
+    <div class="stage">
+      <div class="rail" id="rail">
+        <figure class="slide slide-hero arch"><img class="product-img" id="hero-img" src="assets/refpic-winepinkgood.jpg" alt="Sips Happen The wine tumbler in Blush"></figure>
+        <div class="slide filled"><img src="assets/product-img1.jpg" alt="Blush tumbler taken apart: cup, lid and stem"></div>
+        <div class="slide filled"><img src="assets/product-img2.jpg" alt="Blush tumbler on a table with cheese and grapes"></div>
+        <div class="slide filled"><img src="assets/product-img3.jpg" alt="Noir tumbler with its stem on, and off in a car"></div>
+        <div class="slide filled"><img src="assets/product-img4.jpg" alt="Espresso, Blush and Noir tumblers side by side"></div>
+      </div>
+    </div>
+    <div class="thumbs" id="thumbs">
+      <button class="thumb is-on" aria-label="Product photo"><img id="thumb-img" src="assets/refpic-winepinkgood.jpg" alt=""></button>
+      <button class="thumb" aria-label="Blush tumbler taken apart: cup, lid and stem"><img src="assets/product-img1.jpg" alt=""></button>
+      <button class="thumb" aria-label="Blush tumbler on a table with cheese and grapes"><img src="assets/product-img2.jpg" alt=""></button>
+      <button class="thumb" aria-label="Noir tumbler with its stem on, and off in a car"><img src="assets/product-img3.jpg" alt=""></button>
+      <button class="thumb" aria-label="Espresso, Blush and Noir tumblers side by side"><img src="assets/product-img4.jpg" alt=""></button>
+    </div>
+    <a class="view-all" href="#reviews">View all</a>
+  </div>
+
+  <div class="buy">
+    <div class="buy-card">
+      <div class="bubbles">
+        <a class="bubble" href="#reviews"><span class="stars" aria-hidden="true">★★★★★</span> 14 reviews</a>
+        <span class="bubble bubble-dark">“Worth every penny”</span>
+      </div>
+      <div class="buy-head">
+        <p class="eyebrow">Sips Happen</p>
+        <h1>The wine tumbler</h1>
+        <p class="sub">Pour it. Sip it. Own the mess.</p>
+        <ul class="pills"><li>Lid on top</li><li>Stem comes off</li><li>Double-wall steel</li></ul>
+      </div>
+      <div class="buy-body">
+        <p class="label">Pick your color: <strong id="color-name">Blush</strong></p>
+        <div class="swatches" role="radiogroup" aria-label="Color"><button class="swatch is-on" role="radio" aria-checked="true"><span class="dot"><img src="assets/refpic-winepinkgood.jpg" alt=""></span>Blush</button><button class="swatch" role="radio" aria-checked="false"><span class="dot"><img src="assets/refwine-pic-black.png" alt=""></span>Noir</button><button class="swatch" role="radio" aria-checked="false"><span class="dot"><img src="assets/refwine-pic-espresso.png" alt=""></span>Espresso</button></div>
+        <p class="label">Select size:</p>
+        <div class="sizes" role="radiogroup" aria-label="Pack size"><button class="size is-on" role="radio" aria-checked="true">Single</button><button class="size" role="radio" aria-checked="false">2 pack</button><button class="size" role="radio" aria-checked="false">3 pack</button></div>
+        <div class="offer">
+          <div class="offer-top">
+            <div><strong>One-time purchase</strong><span>Pay once. No subscription.</span></div>
+            <p class="price">$<span class="js-price">00.00</span></p>
+          </div>
+          <ul class="checks"><li>$5.99 shipping, free on orders over $60</li><li>[Return window]</li><li>[Guarantee or warranty]</li></ul>
+        </div>
+        <div class="cta-row">
+          <div class="stepper">
+            <button id="minus" aria-label="Decrease quantity">−</button>
+            <output id="qty">1</output>
+            <button id="plus" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="btn btn-primary btn-cta js-add" id="main-cta"><span>Add to cart · $<span class="js-total">00.00</span></span></button>
+        </div>
+        <div class="accordion">
+          <details open><summary>The details</summary><dl><dt>Stem that comes off</dt><dd>Use it as a wine glass, or lift the cup off and take it with you.</dd><dt>Lid on top</dt><dd>The lid sits on top of the cup and helps stop spills.</dd><dt>Material</dt><dd>Stainless steel with two walls and a vacuum between them, rated to keep drinks cold or warm for 7 to 12 hours.</dd></dl></details>
+          <details><summary>How to clean it</summary><p>Wash it by hand so it lasts longer, and keep it out of the microwave. Wipe the magnet surfaces clean so the stem holds.</p></details>
+        </div>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="tabs" role="tablist"><button role="tab" aria-selected="true" class="tab is-on" data-tab="pair">Pair it with</button><button role="tab" aria-selected="false" class="tab" data-tab="bundle">Bundle and save</button></div>
+      <div class="pair-card"><div class="pair-media"><img class="other-img" src="assets/refwine-pic-black.png" alt=""></div>
+        <div class="pair-info"><h3 id="pair-title"></h3><p id="pair-text"></p><button class="btn btn-outline btn-sm js-add" id="pair-add">Add to cart</button></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band how" id="how">
+  <div class="split panel">
+    <div class="split-text">
+      <h2>Pour, lid, sip</h2>
+      <p class="lead">Wine night in just three easy steps.</p>
+      <ol class="steps"><li>Pour your favorite into the cup.</li><li>Pop the lid on.</li><li>Sip on the porch, by the pool or on the couch. Spills happen.</li></ol>
+      
+    </div>
+    <div class="split-media"><div class="video-frame"><video id="demo" src="assets/happywan-20261217-0001-1797519592902.mp4" poster="assets/happywan-20261217-0001-1797519592902-poster.jpg" autoplay muted loop playsinline></video><button class="pause" id="pause" aria-label="Pause video">❚❚</button></div></div>
+  </div>
+</section>
+
+<section class="band faq-row">
+  
+  <div class="panel faq">
+    <h2>Got questions?</h2>
+    <div class="accordion plus-dots"><details><summary>What is it?</summary><p>A stainless steel wine tumbler with a lid and a magnetic stem. Keep the stem on for a wine glass, or pull it off and take the cup with you. It comes in Blush, Noir and Espresso.</p></details>
+      <details><summary>How is it different from a wine glass?</summary><p>It has two steel walls with a vacuum between them, rated to keep drinks cold or warm for 7 to 12 hours. You can drop the worry about broken glass, and the lid helps stop spills.</p></details>
+      <details><summary>Is it dishwasher safe?</summary><p>Wash it by hand so it lasts longer, and keep it out of the microwave. Wipe the magnet surfaces clean so the stem holds.</p></details>
+      <details><summary>How much is shipping?</summary><p>Shipping is $5.99. It is free on orders over $60.</p></details>
+      <details><summary>How long does shipping take?</summary><p>Plan on about 2 to 3 weeks for delivery within the US.</p></details>
+      <details><summary>Can I return it?</summary><p>[Answer placeholder]</p></details></div>
+  </div>
+</section>
+
+
+
+
+
+<section class="reviews" id="reviews">
+  <div class="summary">
+    <div class="score">
+      <p class="score-line"><strong>5.0</strong> <span class="stars">★★★★★</span> <span>Based on 14 reviews</span></p>
+      <ul class="bars"><li>5 ★ <i style="--w:100%"></i> 14</li><li>4 ★ <i style="--w:0%"></i> 0</li><li>3 ★ <i style="--w:0%"></i> 0</li><li>2 ★ <i style="--w:0%"></i> 0</li><li>1 ★ <i style="--w:0%"></i> 0</li></ul>
+    </div>
+    
+    <div class="shots"><img src="assets/review-01.jpg" alt="Customer photo from t***r"><img src="assets/review-02.jpg" alt="Customer photo from t***r"><img src="assets/review-03.jpg" alt="Customer photo from e***r"><img src="assets/review-04.jpg" alt="Customer photo from c***r"><img src="assets/review-05.jpg" alt="Customer photo from k***r"><img src="assets/review-06.jpg" alt="Customer photo from g***r"><img src="assets/review-07.jpg" alt="Customer photo from g***r"><img src="assets/review-08.jpg" alt="Customer photo from e***r"><img src="assets/review-09.jpg" alt="Customer photo from e***r"></div>
+  </div>
+  <div class="review-tools">
+    <button class="btn btn-outline">Filters</button>
+    <div class="right">
+      <button class="btn btn-outline">Write a review</button>
+      <select aria-label="Sort reviews"><option>Featured</option><option>Newest</option><option>Highest rated</option></select>
+    </div>
+  </div>
+  <article class="review">
+    <div class="review-who"><strong>Shopper</strong><div class="reviewing"><p><b>Reviewing</b><br>Frosted Brown</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>02 Dec 2026</time></p><p>The magnetic connection is stable and strong. It doesn't come off when I lift the full cup, absolutely secure.</p></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>Shopper</strong><div class="reviewing"><p><b>Reviewing</b><br>Frosted Brown</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>02 Dec 2026</time></p><p>Vacuum insulation works amazingly well. my white wine stayed chilled for hours even sitting out in warm outdoor sunshine.</p></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>Shopper</strong><div class="reviewing"><p><b>Reviewing</b><br>Frosted Brown</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>02 Dec 2026</time></p><p>As shown in the photos. Elegant for dining and practical for traveling.</p></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>Shopper</strong><div class="reviewing"><p><b>Reviewing</b><br>Frosted Brown</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>02 Dec 2026</time></p></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>Shopper</strong><div class="reviewing"><p><b>Reviewing</b><br>Frosted Brown</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>02 Dec 2026</time></p></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>Shopper</strong><div class="reviewing"><p><b>Reviewing</b><br>Frosted Brown</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>02 Dec 2026</time></p></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>Shopper</strong><div class="reviewing"><p><b>Reviewing</b><br>Frosted Brown</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>02 Dec 2026</time></p></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>t***r</strong><div class="reviewing"><p><b>Reviewing</b><br>Black</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>26 Nov 2026</time></p><p>Best portable wine glass i’ve ordered! it holds temperature well, suitable for home bar and gatherings. worth every penny.</p><div class="review-photos"><img src="assets/review-01.jpg" alt="Customer photo from t***r"><img src="assets/review-02.jpg" alt="Customer photo from t***r"></div></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>e***r</strong><div class="reviewing"><p><b>Reviewing</b><br>Black</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>25 Nov 2026</time></p><p>This magnetic wine glass is very ingenious! The stem holds firmly and is easy to disassemble and clean. It keeps drinks cold for hours, making it ideal for outdoor parties.</p><div class="review-photos"><img src="assets/review-03.jpg" alt="Customer photo from e***r"></div></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>c***r</strong><div class="reviewing"><p><b>Reviewing</b><br>Black</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>25 Nov 2026</time></p><p>Great creative design! The magnetic detachable stem is a really cool feature. It feels stable, the leak-proof lid fits well, ideal for wine and cocktails.</p><div class="review-photos"><img src="assets/review-04.jpg" alt="Customer photo from c***r"></div></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>k***r</strong><div class="reviewing"><p><b>Reviewing</b><br>Black</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>24 Nov 2026</time></p><p>This stainless steel wine goblet is so elegant! the double-wall design keeps my wine cold for hours, no condensation on the outside. love the magnetic lid, fits tightly and prevents spills. shatterproof, perfect for outdoor parties!</p><div class="review-photos"><img src="assets/review-05.jpg" alt="Customer photo from k***r"></div></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>g***r</strong><div class="reviewing"><p><b>Reviewing</b><br>Black</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>26 Nov 2026</time></p><p>Very creative magnetic goblet! elegant appearance, good sealing. it has become my go-to cup for daily dinner.</p><div class="review-photos"><img src="assets/review-06.jpg" alt="Customer photo from g***r"><img src="assets/review-07.jpg" alt="Customer photo from g***r"></div></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>e***r</strong><div class="reviewing"><p><b>Reviewing</b><br>Black</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>26 Nov 2026</time></p><p>I was worried it would spill, but the magnetic stem fits perfectly. it’s lightweight and looks elegant on the dinner table.</p><div class="review-photos"><img src="assets/review-08.jpg" alt="Customer photo from e***r"><img src="assets/review-09.jpg" alt="Customer photo from e***r"></div></div>
+  </article>
+  <article class="review">
+    <div class="review-who"><strong>l***r</strong><div class="reviewing"><p><b>Reviewing</b><br>Black</p></div></div>
+    <div class="review-body"><p class="review-top"><span class="stars">★★★★★</span><time>26 Nov 2026</time></p><p>Multiple color options are fantastic! the cup feels smooth, magnetic assembly is simple, great gift for wine lovers.</p><div class="review-photos"><img src="assets/review-10.jpg" alt="Customer photo from l***r"></div></div>
+  </article>
+  <div class="show-more"><button class="btn btn-outline">Show more</button></div>
+</section>
+</main>
+
+
+
+
+
+<div class="sticky-bar" id="sticky" hidden>
+  <button class="btn btn-primary js-add">Add to cart · $<span class="js-total">00.00</span></button>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

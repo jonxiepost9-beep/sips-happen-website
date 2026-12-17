@@ -1,0 +1,2 @@
+- 2026-12-18: fill social proof and feature three. Social proof: "“Worth every penny”" (quoted from a supplied AliExpress review). Feature three: "Double-wall steel".
+- 2026-12-18: remove the fine print and footer (brand.json "hide"). Never mention AliExpress: source line removed, "AliExpress Shopper" renamed "Shopper".
